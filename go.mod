@@ -2,13 +2,13 @@ module github.com/ancientlore/served
 
 require (
 	github.com/kardianos/service v1.3.0
-	golang.org/x/tools v0.52.0
+	golang.org/x/tools v0.53.0
 	golang.org/x/tools/godoc v0.1.0-deprecated
 )
 
 require (
 	github.com/yuin/goldmark v1.8.5 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
 
